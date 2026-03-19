@@ -1,5 +1,7 @@
 from fastapi import FastAPI, HTTPException
-import httpx, os, sqlite3
+import httpx
+import os
+import sqlite3
 from datetime import datetime
 
 app = FastAPI(title="Currency Converter API")
